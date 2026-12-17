@@ -1,0 +1,54 @@
+---
+description: OS Final Project rules (always apply)
+alwaysApply: true
+---
+# Project
+Student ID 240108039. OS Final Project "Your Machine on the Table".
+Python 3.10+, standard library only. Windows. All personal numbers
+(jobs, Q, F, ref string, BUF, PROD, CONS, K, SMB, HEAD, disk requests)
+MUST be read from params.txt by the code. Never hardcode them.
+Assignment text: docs/assignment.md. Read it before planning.
+
+# Hard constraints
+- Every program prints first: ID=<id> HOST=<socket.gethostname()> TIME=<date time>
+- Exact output lines (one per algorithm):
+  AVG <alg> W=<x.xx> TAT=<x.xx> R=<x.xx>
+  FAULTS <alg> F=<frames> <count>
+  TOTAL <alg> <movement>
+  SUM <sum> EXPECTED <sum>
+  <alg> names: FCFS SJF RR SRTF FIFO LRU OPT CLOCK FCFS SSTF SCAN CLOOK
+- Exact rules from the assignment: ties = earlier arrival then smaller job
+  number; RR: jobs arriving at or before t join queue before the preempted
+  job; preemptive algs decide every time unit and the running job keeps the
+  CPU on a tie; context switch costs 0; OPT ties = earliest loaded; Clock
+  hand starts at frame 0, hit only sets R=1; SCAN goes to 199 first;
+  C-LOOK jump counts as movement; request == head costs 0.
+- Buffer: threading.Semaphore x2 + one Lock, no queue.Queue.
+- Do NOT edit predictions.md or anything in photos/ ever.
+
+# Gates (check with git log before starting)
+- Do not create sched.py until `git log -- photos/b1.jpg` is non-empty.
+- Do not create paging.py until `git log -- photos/c1.jpg` is non-empty.
+If a gate fails, stop and tell the user.
+
+# Git
+- Commit small and often (>=15 total, >=5 different days).
+- Message always starts with the day: "day3: LRU works, Clock still wrong".
+- Get dates/times from the system (Get-Date), never invent them.
+
+# Teaching mode (the user must defend every line orally)
+- Write code in small pieces, one function at a time, with short comments.
+- After each file, explain it line by line in simple words and give 3
+  "what if I change/remove this line" questions.
+- Prefer simple readable code over clever code.
+
+# Daily logging (when the user says "end of day")
+1. Run git status and git log --oneline -10, and get the current date/time
+   from the system (Get-Date). Never invent a date or time.
+2. Append to ai_use.md: the real date, a brief honest summary of today's
+   prompts, and the files created or modified.
+3. Append directly to log.md: a very short, plain, natural 2-3 sentence
+   entry based strictly on today's git commits and the chat. Cover what was
+   done, one small technical problem or fix if one occurred, and one quick
+   thing learned. Super simple and brief. No fluff, no essay, no placeholders.
+4. Do NOT edit predictions.md or anything in photos/.
