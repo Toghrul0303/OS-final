@@ -1,0 +1,16 @@
+﻿Student ID     : 240108039
+Variant V      : 1 -> SRTF
+RR quantum Q   : 3
+Jobs (name, arrival, burst, priority):
+    P1 0 10 5
+    P2 6 4 2
+    P3 1 11 1
+    P4 7 9 1
+    P5 6 5 2
+    P6 6 7 1
+Frames F       : 3
+Reference str  : 7 3 6 3 0 3 3 1 4 4 5 6 0 5 7 3 1 1 6 6
+Buffer slots   : 5  producers: 3  consumers: 3  items K: 3300
+File size      : 256 MB
+Disk head      : 163  cylinders 0..199
+Disk requests  : 124 158 14 31 191 122 49 48
