@@ -1,0 +1,6 @@
+ID=240108039 HOST=LAPTOP-5QPRV49E TIME=2026-12-22 20:14:18
+run 1 SUM 5446650 EXPECTED 5446650 once True time 0.0197 s missing 0 duplicate 0
+run 2 SUM 5446650 EXPECTED 5446650 once True time 0.0191 s missing 0 duplicate 0
+run 3 SUM 5446650 EXPECTED 5446650 once True time 0.0180 s missing 0 duplicate 0
+run 4 SUM 5446650 EXPECTED 5446650 once True time 0.0220 s missing 0 duplicate 0
+run 5 SUM 5446650 EXPECTED 5446650 once True time 0.0211 s missing 0 duplicate 0

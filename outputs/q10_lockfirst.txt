@@ -1,0 +1,3 @@
+ID=240108039 HOST=LAPTOP-5QPRV49E TIME=2026-12-22 20:14:18
+after 3 s alive_threads 6 produced 5 consumed 0 buf_len 5
+TIMEOUT lock taken before semaphore wait; threads still alive
