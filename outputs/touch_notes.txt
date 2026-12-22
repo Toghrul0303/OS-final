@@ -1,0 +1,13 @@
+touch.py page-fault reading
+Host: LAPTOP-5QPRV49E
+PID: 21520
+Tool: Win32_PerfRawData_PerfProc_Process
+When: after all 3 runs finished
+
+Total page faults: 101877
+Expected from touching the buffer: 3 runs x 32768 pages = 98304
+Difference: 101877 - 98304 = 3573
+The extra faults are Python/runtime overhead, not the 128 MB buffer itself.
+
+Each run reserves S/2 = 128 MB. Page size 4096 bytes.
+128 * 1024 * 1024 / 4096 = 32768 pages per first-touch pass.
