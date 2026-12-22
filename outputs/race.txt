@@ -1,0 +1,15 @@
+ID=240108039 HOST=LAPTOP-5QPRV49E TIME=2026-12-22 19:23:04
+threads 3 each 200000 expected 600000
+unlocked run 1 total 600000 lost 0 time 0.0189 s
+unlocked run 2 total 600000 lost 0 time 0.0234 s
+unlocked run 3 total 600000 lost 0 time 0.0312 s
+unlocked run 4 total 600000 lost 0 time 0.0436 s
+unlocked run 5 total 600000 lost 0 time 0.0233 s
+no lost update, retry with sys.setswitchinterval(0.000001)
+retry run 1 total 600000 lost 0 time 0.0285 s
+retry run 2 total 600000 lost 0 time 0.0243 s
+retry run 3 total 600000 lost 0 time 0.0251 s
+retry run 4 total 600000 lost 0 time 0.0237 s
+retry run 5 total 600000 lost 0 time 0.0242 s
+locked total 600000 time 0.0868 s
+unlocked average time 0.0281 s
