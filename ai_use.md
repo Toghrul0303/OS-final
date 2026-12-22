@@ -32,3 +32,6 @@ Phase 3: these log notes were updated from the saved outputs and git commits.
 
 2026-12-22 21:01:40
 I placed build_report.py and photos/a_terminal.png in the project. I asked Cursor to run python build_report.py, check that the terminal screenshot is in report.pdf, confirm the page count, and update these notes. The rebuilt report.pdf is 6 pages. Page 1 embeds a_terminal.png, and the old note that the terminal screenshot was missing is gone. The photos were read from photos/ at their original pixel sizes. predictions.md and the paper photos were not edited.
+
+2026-12-22 21:06:29
+I asked Cursor to remove report_v1.pdf and build_report.py and commit that cleanup. Cursor deleted those two files and added a short note here and in log.md. report.pdf was left unchanged. predictions.md and photos/ were not edited.

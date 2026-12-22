@@ -18,3 +18,6 @@ START earlier this evening, END 20:18. I recorded the missing B3, Q10, and C3 me
 
 2026-12-22 21:01:40
 I rebuilt report.pdf with build_report.py using the original photos, including the new photos/a_terminal.png. The report is 6 pages, and the terminal screenshot shows the user name and computer name. The first build failed because reportlab was not installed, so that package was added and the PDF was built again.
+
+2026-12-22 21:06:29
+I removed report_v1.pdf and build_report.py after the final report.pdf was already rebuilt. The submitted report stays report.pdf.
