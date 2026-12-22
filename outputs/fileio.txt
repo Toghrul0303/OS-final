@@ -1,0 +1,12 @@
+ID=240108039 HOST=LAPTOP-5QPRV49E TIME=2026-12-22 19:24:15
+case MB/s
+write 4KB no_fsync 801.00
+write 64KB no_fsync 1990.34
+write 1MB no_fsync 2378.40
+write 4KB fsync_end 503.70
+write 64KB fsync_end 908.33
+write 1MB fsync_end 1258.77
+write 2MB 4KB fsync_each 19.86
+read first 2349.99
+read second 2636.74
+test files deleted
