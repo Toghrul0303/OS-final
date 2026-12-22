@@ -1,0 +1,7 @@
+ID=240108039 HOST=LAPTOP-5QPRV49E TIME=2026-12-22 20:14:39
+EXTRA probe threads 3 each 200000 expected 600000
+probe run 1 total 200000 lost 400000 time 0.2313 s
+probe run 2 total 200000 lost 400000 time 0.2577 s
+probe run 3 total 200209 lost 399791 time 0.2565 s
+probe run 4 total 200168 lost 399832 time 0.2552 s
+probe run 5 total 200198 lost 399802 time 0.2356 s
