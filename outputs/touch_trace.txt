@@ -1,0 +1,7 @@
+ID=240108039 HOST=LAPTOP-5QPRV49E TIME=2026-12-22 20:14:39
+pid 12524 reserve_mb 128 page_size 4096
+before_pass1 PageFaultCount 3858 WorkingSetSize 15388672
+after_pass1 PageFaultCount 36692 WorkingSetSize 149614592
+after_pass2 PageFaultCount 36693 WorkingSetSize 149618688
+first 0.0262 s second 0.0012 s
+fault_delta_pass1 32834 fault_delta_pass2 1
