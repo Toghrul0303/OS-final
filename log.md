@@ -15,3 +15,6 @@ I wrote touch.py, race.py, buffer.py, philo.py, disk.py, and fileio.py, and save
 
 2026-12-22 20:18:08
 START earlier this evening, END 20:18. I recorded the missing B3, Q10, and C3 measurements and rebuilt the report from those saved outputs. burn.py copies still printed about 15.00 s because the program stops after 15 wall-clock seconds, and the no-lock buffer still printed the correct SUM in 5 runs. I learned that a printed time near 15 s does not show CPU contention when the program itself waits until 15 seconds have passed. PROBLEM: Get-Counter was too slow for the context-switch count, so the native thread counter was used after a WMI check. LEARNED: taking the buffer Lock before the semaphore wait filled the buffer and hung with 0 items consumed.
+
+2026-12-22 21:01:40
+I rebuilt report.pdf with build_report.py using the original photos, including the new photos/a_terminal.png. The report is 6 pages, and the terminal screenshot shows the user name and computer name. The first build failed because reportlab was not installed, so that package was added and the PDF was built again.
