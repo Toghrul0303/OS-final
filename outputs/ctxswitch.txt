@@ -1,0 +1,24 @@
+method: NtQuerySystemInformation thread ContextSwitches, summed by PID
+check: native query matched WMI on one live PID, 4 threads, sum 40
+
+LABEL burn.py
+PID 30636
+START threads 4 switches 186
+END threads 4 switches 7747
+DELTA 7561
+EXIT 0
+STDOUT
+ID=240108039 HOST=LAPTOP-5QPRV49E TIME=2026-12-22 20:13:31
+burn took 15.00 seconds
+loops 265858884
+
+LABEL sleeper.py
+PID 24864
+START threads 4 switches 72
+END threads 4 switches 1075
+DELTA 1003
+EXIT 0
+STDOUT
+ID=240108039 HOST=LAPTOP-5QPRV49E TIME=2026-12-22 20:13:46
+slept 1000 times for 10 ms
+
