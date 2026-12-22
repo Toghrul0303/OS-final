@@ -1,0 +1,15 @@
+ID=240108039 HOST=LAPTOP-5QPRV49E TIME=2026-12-22 19:23:20
+wait-for: each philosopher holds left fork and waits for right fork
+DEADLOCK
+fork 0 held_by 0
+fork 1 held_by 1
+fork 2 held_by 2
+fork 3 held_by 3
+fork 4 held_by 4
+version 1 stopped after deadlock
+version 2 ran 30 seconds with no deadlock
+philosopher 0 ate 944093
+philosopher 1 ate 19312811
+philosopher 2 ate 17336161
+philosopher 3 ate 77321578
+philosopher 4 ate 11144127
