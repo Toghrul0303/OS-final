@@ -1,0 +1,5 @@
+﻿TIME 2026-12-22 20:14:54
+OS Microsoft Windows 11 Home 10.0.26300
+FileSystem NTFS
+AllocationUnitSize 4096
+LogicalDisk FileSystem NTFS

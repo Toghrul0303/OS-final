@@ -4,6 +4,11 @@ Values below are taken from Task Manager screenshots in `photos/` and from `pyth
 
 - Host: LAPTOP-5QPRV49E
 - OS: Windows 11
+- OS version measured 2026-12-22: Microsoft Windows 11 Home 10.0.26300
+  - Source: Get-CimInstance Win32_OperatingSystem, saved in outputs/machine_extra.txt
+- File system of C:: NTFS
+  - Cluster size: 4096 bytes (Get-Volume AllocationUnitSize)
+  - Source: outputs/machine_extra.txt
 - CPU: Intel(R) Core(TM) i9-14900HX
   - Base speed: 2.20 GHz
   - Sockets: 1
